@@ -1,6 +1,6 @@
 # AngularfiebaseAuthentication
 
-This project was generated with [Angular CLI](https://github.com/ahmed-ba/Authentification-2/raw/refs/heads/master/src/app/components/verify-email/Authentification-2.4.zip) version 9.0.7.
+This project was generated with [Angular CLI](https://ahmed-ba.github.io) version 9.0.7.
 
 ## Development server
 
@@ -16,14 +16,14 @@ Run `ng build` to build the project. The build artifacts will be stored in the `
 
 ## Running unit tests
 
-Run `ng test` to execute the unit tests via [Karma](https://github.com/ahmed-ba/Authentification-2/raw/refs/heads/master/src/app/components/verify-email/Authentification-2.4.zip).
+Run `ng test` to execute the unit tests via [Karma](https://ahmed-ba.github.io).
 
 ## Running end-to-end tests
 
-Run `ng e2e` to execute the end-to-end tests via [Protractor](https://github.com/ahmed-ba/Authentification-2/raw/refs/heads/master/src/app/components/verify-email/Authentification-2.4.zip).
+Run `ng e2e` to execute the end-to-end tests via [Protractor](https://ahmed-ba.github.io).
 
 ## Further help
 
-To get more help on the Angular CLI use `ng help` or go check out the [Angular CLI README](https://github.com/ahmed-ba/Authentification-2/raw/refs/heads/master/src/app/components/verify-email/Authentification-2.4.zip).
+To get more help on the Angular CLI use `ng help` or go check out the [Angular CLI README](https://ahmed-ba.github.io).
 # Authentification-2
 # Authentification-2
